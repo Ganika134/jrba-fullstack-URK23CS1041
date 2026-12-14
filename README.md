@@ -153,8 +153,9 @@ The project uses SQLite. Database schema, seed data, and required SQL queries ar
 
 ## Deployment
 
-**Live Application:** Add your deployed Render URL here after deployment.
+**Live Application:** https://aadukulam-sports-arena.onrender.com/
 
 ## GitHub Repository
 
 https://github.com/Ganika134/jrba-fullstack-URK23CS1041
+
